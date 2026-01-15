@@ -1,0 +1,9 @@
+<div class="card">
+      <h3 class="font-semibold mb-2">Users</h3>
+      <button
+        *ngFor="let user of users"
+        class="block w-full text-left p-2 hover:bg-gray-100"
+        (click)="select(user)">
+        {{ user }}
+      </button>
+    </div>

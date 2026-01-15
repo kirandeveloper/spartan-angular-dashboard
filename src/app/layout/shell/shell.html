@@ -1,0 +1,13 @@
+<div class="flex h-screen bg-gray-100">
+      <aside class="w-64 bg-white shadow-xl p-4">
+        <h2 class="text-xl font-bold text-brand">Spartan App</h2>
+        <nav class="mt-6 space-y-2">
+          <a routerLink="/dashboard" class="block hover:text-brand">Dashboard</a>
+          <a routerLink="/settings" class="block hover:text-brand">Settings</a>
+        </nav>
+      </aside>
+
+      <main class="flex-1 p-6 overflow-auto">
+        <router-outlet />
+      </main>
+    </div>

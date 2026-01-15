@@ -1,0 +1,9 @@
+<div class="card animate-fade-in">
+      <h3 class="font-semibold mb-2">Details</h3>
+      <p *ngIf="user(); else empty">
+        Selected User: <strong>{{ user() }}</strong>
+      </p>
+      <ng-template #empty>
+        <p class="text-gray-400">No user selected</p>
+      </ng-template>
+</div>
